@@ -21,6 +21,3 @@ To play SpaceInworder, visit the [itch.io page](https://rishika-pathak.itch.io/s
 
 ## License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Project Report
-For a detailed report on the development process, gameplay mechanics, and future enhancements, please refer to the [Project Report](ProjectReport.md) file.
